@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Donau Links configuration",
+  "description": "Inhalt der Linkseite. Wird von tests/validate_config.py zusätzlich geprüft (Icons, Bilder, Daten).",
+  "type": "object",
+  "required": ["site", "categories", "links"],
+  "$defs": {
+    "i18n": {
+      "type": "object",
+      "properties": { "de": { "type": "string" }, "bg": { "type": "string" } },
+      "required": ["de"],
+      "additionalProperties": false
+    },
+    "url": { "type": "string", "pattern": "^(https://|mailto:|tel:)" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}(T.*)?$", "description": "z. B. 2027-03-31 (Tag, an dem der Link verschwindet) oder 2027-03-31T18:00:00+01:00" }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "type": "integer" },
+    "site": {
+      "type": "object",
+      "required": ["name", "intro", "legal"],
+      "properties": {
+        "url": { "type": "string" },
+        "defaultLanguage": { "enum": ["de", "bg"] },
+        "name": { "$ref": "#/$defs/i18n" },
+        "shortName": { "$ref": "#/$defs/i18n" },
+        "location": { "$ref": "#/$defs/i18n" },
+        "intro": { "$ref": "#/$defs/i18n" },
+        "logo": { "type": "string" },
+        "mainWebsite": { "$ref": "#/$defs/i18n" },
+        "legal": {
+          "type": "object",
+          "required": ["imprint", "privacy"],
+          "properties": { "imprint": { "$ref": "#/$defs/i18n" }, "privacy": { "$ref": "#/$defs/i18n" } }
+        },
+        "social": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "url"],
+            "properties": {
+              "id": { "type": "string" }, "label": { "type": "string" }, "icon": { "type": "string" },
+              "url": { "$ref": "#/$defs/url" }, "active": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "properties": { "id": { "type": "string" }, "order": { "type": "integer" }, "title": { "$ref": "#/$defs/i18n" } },
+        "additionalProperties": false
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "url", "category", "icon", "order"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Eindeutiger Name, nur a-z, 0-9, -" },
+          "title": { "$ref": "#/$defs/i18n" },
+          "description": { "$ref": "#/$defs/i18n" },
+          "meta": { "$ref": "#/$defs/i18n", "description": "Kurze Zeile mit Datum/Ort (nur bei hervorgehobenen Links sichtbar)" },
+          "url": { "$ref": "#/$defs/url", "description": "Standard-Adresse" },
+          "urls": {
+            "type": "object",
+            "description": "Optionale Adresse je Sprache",
+            "properties": { "de": { "$ref": "#/$defs/url" }, "bg": { "$ref": "#/$defs/url" } },
+            "additionalProperties": false
+          },
+          "category": { "type": "string" },
+          "icon": {
+            "enum": ["facebook", "instagram", "linkedin", "youtube", "whatsapp", "mail", "calendar", "dance", "child", "school", "music", "users", "document", "folder", "card", "heart", "info", "handshake", "news", "globe", "pin", "link"]
+          },
+          "image": { "type": "string", "description": "Relativer Pfad, z. B. assets/images/fest.webp" },
+          "order": { "type": "integer" },
+          "active": { "type": "boolean" },
+          "featured": { "type": "boolean" },
+          "publishFrom": { "$ref": "#/$defs/date" },
+          "expiresAt": { "$ref": "#/$defs/date" },
+          "note": { "type": "string", "description": "Interne Notiz, wird nicht angezeigt" }
+        }
+      }
+    }
+  }
+}

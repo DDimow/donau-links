@@ -1,0 +1,328 @@
+{
+  "$schema": "./links.schema.json",
+  "version": 1,
+  "site": {
+    "url": "https://links.donau-nrw.de/",
+    "defaultLanguage": "de",
+    "name": {
+      "de": "Deutsch-Bulgarische Gesellschaft „Donau“ NRW e.V.",
+      "bg": "Германо-българско дружество „Дунав“ NRW e.V."
+    },
+    "shortName": { "de": "Donau", "bg": "Дунав" },
+    "location": { "de": "Düsseldorf · seit 2010", "bg": "Дюселдорф · от 2010" },
+    "intro": {
+      "de": "Bulgarische Kultur in Düsseldorf: Volkstanz, Sprachschule, Feste und Begegnungen – für alle, die Bulgarien im Herzen tragen.",
+      "bg": "Българска култура в Дюселдорф: народни танци, училище по български език, празници и срещи – за всички, които носят България в сърцето си."
+    },
+    "logo": "assets/logo/logo-mark.png",
+    "mainWebsite": { "de": "https://www.donau-nrw.de/de/home-bg/", "bg": "https://www.donau-nrw.de/" },
+    "legal": {
+      "imprint": { "de": "https://www.donau-nrw.de/de/impressum-de/", "bg": "https://www.donau-nrw.de/impressum/" },
+      "privacy": { "de": "https://www.donau-nrw.de/datenschutzerklarung/", "bg": "https://www.donau-nrw.de/datenschutzerklarung/" }
+    },
+    "social": [
+      { "id": "facebook", "label": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/profile.php?id=100085522233168", "active": true },
+      { "id": "instagram", "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/ensemble.donau/", "active": true },
+      { "id": "youtube", "label": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/channel/UCTGZe9RSQJET7EE3YJW5Dmw", "active": true },
+      { "id": "linkedin", "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/company/de-bg-donau/", "active": true },
+      { "id": "email", "label": "E-Mail", "icon": "mail", "url": "mailto:info@donau-nrw.de", "active": true }
+    ]
+  },
+  "categories": [
+    { "id": "aktuell", "order": 1, "title": { "de": "Aktuell", "bg": "Актуално" } },
+    { "id": "mitmachen", "order": 2, "title": { "de": "Mitmachen", "bg": "Включете се" } },
+    { "id": "verein", "order": 3, "title": { "de": "Der Verein", "bg": "Дружеството" } },
+    { "id": "kontakt", "order": 4, "title": { "de": "Kontakt", "bg": "Контакти" } }
+  ],
+  "links": [
+    {
+      "id": "horoteka",
+      "category": "aktuell",
+      "order": 1,
+      "active": true,
+      "featured": true,
+      "icon": "dance",
+      "title": { "de": "Horoteka – Volkstanz mit Irina", "bg": "Хоротека – народни танци с Ирина" },
+      "description": {
+        "de": "Offene Gruppe für Anfänger und Fortgeschrittene. Ohne Voranmeldung – einfach vorbeikommen.",
+        "bg": "Отворена група за начинаещи и напреднали. Без предварително записване – просто елате."
+      },
+      "meta": {
+        "de": "Jeden Freitag · 20:00–22:00 · St.-Benedikt-Schule, Düsseldorf",
+        "bg": "Всеки петък · 20:00–22:00 · St.-Benedikt-Schule, Дюселдорф"
+      },
+      "url": "https://www.donau-nrw.de/de/bulgarische-volkstanze-fur-erwachsene/#horoteka",
+      "urls": {
+        "de": "https://www.donau-nrw.de/de/bulgarische-volkstanze-fur-erwachsene/#horoteka",
+        "bg": "https://www.donau-nrw.de/bulgarski-narodni-tanci-za-vuzrastni/#horoteka"
+      }
+    },
+    {
+      "id": "weihnachtsfeier-2026",
+      "category": "aktuell",
+      "order": 2,
+      "active": true,
+      "featured": false,
+      "icon": "calendar",
+      "title": { "de": "Weihnachtsfeier 2026", "bg": "Коледно парти 2026" },
+      "description": {
+        "de": "Festlicher Abend mit bulgarischen Volkstänzen, Musik und Kultur. Sa, 21.11.2026, 17:00 Uhr.",
+        "bg": "Празнична вечер с български народни танци, музика и култура. Събота, 21.11.2026, 17:00 ч."
+      },
+      "url": "https://www.facebook.com/events/1090781163861193/",
+      "expiresAt": "2026-11-22"
+    },
+    {
+      "id": "veranstaltungen-facebook",
+      "category": "aktuell",
+      "order": 3,
+      "active": true,
+      "featured": false,
+      "icon": "calendar",
+      "title": { "de": "Alle Veranstaltungen", "bg": "Всички събития" },
+      "description": {
+        "de": "Aktuelle Termine in unserer Facebook-Gruppe.",
+        "bg": "Актуални събития в нашата Facebook група."
+      },
+      "url": "https://www.facebook.com/groups/150470551644579/events"
+    },
+    {
+      "id": "news-zuhause",
+      "category": "aktuell",
+      "order": 4,
+      "active": true,
+      "featured": false,
+      "icon": "news",
+      "title": {
+        "de": "Ein neuer Schritt zu einem Zuhause für die bulgarische Gemeinschaft",
+        "bg": "Нова стъпка към дом за българската общност"
+      },
+      "description": { "de": "Neuigkeiten aus dem Verein, Oktober 2026.", "bg": "Новини от дружеството, октомври 2026." },
+      "url": "https://www.donau-nrw.de/de/2026/10/03/neuer-schritt-zuhause-bulgarische-gemeinschaft-duesseldorf/",
+      "urls": {
+        "de": "https://www.donau-nrw.de/de/2026/10/03/neuer-schritt-zuhause-bulgarische-gemeinschaft-duesseldorf/",
+        "bg": "https://www.donau-nrw.de/2026/10/03/nova-stpka-km-dom-za-blgarskata-obshhnost-v-dyuseldorf/"
+      },
+      "publishFrom": "2026-10-03",
+      "expiresAt": "2027-04-01"
+    },
+    {
+      "id": "volkstanz-erwachsene",
+      "category": "mitmachen",
+      "order": 1,
+      "active": true,
+      "featured": false,
+      "icon": "dance",
+      "title": { "de": "Bulgarische Volkstänze für Erwachsene", "bg": "Български народни танци за възрастни" },
+      "description": {
+        "de": "Horoteka freitags, Ensemble „Donau“ montags.",
+        "bg": "Хоротека в петък, ансамбъл „Дунав“ в понеделник."
+      },
+      "url": "https://www.donau-nrw.de/de/bulgarische-volkstanze-fur-erwachsene/",
+      "urls": {
+        "de": "https://www.donau-nrw.de/de/bulgarische-volkstanze-fur-erwachsene/",
+        "bg": "https://www.donau-nrw.de/bulgarski-narodni-tanci-za-vuzrastni/"
+      }
+    },
+    {
+      "id": "tanzschule-kinder",
+      "category": "mitmachen",
+      "order": 2,
+      "active": true,
+      "featured": false,
+      "icon": "child",
+      "title": { "de": "Tanzschule für Kinder und Jugendliche", "bg": "Танцова школа за деца и младежи" },
+      "description": {
+        "de": "Ab 4 Jahren, drei Altersgruppen, Unterricht samstags.",
+        "bg": "От 4 години, три възрастови групи, занятия в събота."
+      },
+      "url": "https://www.donau-nrw.de/de/bulgarische-volkstaenze-fuer-kinder-und-jugendliche/",
+      "urls": {
+        "de": "https://www.donau-nrw.de/de/bulgarische-volkstaenze-fuer-kinder-und-jugendliche/",
+        "bg": "https://www.donau-nrw.de/bulgarski-narodni-tanci-za-deca-i-unoshi/"
+      }
+    },
+    {
+      "id": "sprachschule",
+      "category": "mitmachen",
+      "order": 3,
+      "active": true,
+      "featured": false,
+      "icon": "school",
+      "title": { "de": "Bulgarische Sprachschule", "bg": "Школа по български език" },
+      "description": {
+        "de": "Bulgarisch und Literatur für die 1.–4. Klasse, Vorschulgruppe 4–6 Jahre.",
+        "bg": "Български език и литература за 1.–4. клас, предучилищна група 4–6 години."
+      },
+      "url": "https://www.donau-nrw.de/de/bulgarische-shule-dusseldorf/",
+      "urls": {
+        "de": "https://www.donau-nrw.de/de/bulgarische-shule-dusseldorf/",
+        "bg": "https://www.donau-nrw.de/shkola-po-bulgarski-ezik-za-deca/"
+      }
+    },
+    {
+      "id": "anmeldung-sprachschule",
+      "category": "mitmachen",
+      "order": 4,
+      "active": true,
+      "featured": false,
+      "icon": "document",
+      "title": { "de": "Anmeldeformular Sprachschule (PDF)", "bg": "Формуляр за записване в школата (PDF)" },
+      "description": { "de": "Zum Ausdrucken und Ausfüllen.", "bg": "За разпечатване и попълване." },
+      "url": "https://www.donau-nrw.de/wp-content/uploads/2026/11/anmeldeformular_bulgarische_schule_donau_2026.pdf"
+    },
+    {
+      "id": "kinderchor",
+      "category": "mitmachen",
+      "order": 5,
+      "active": true,
+      "featured": false,
+      "icon": "music",
+      "title": { "de": "Chor für Kinder", "bg": "Хор за деца" },
+      "description": { "de": "Bulgarische Lieder für die Kleinen.", "bg": "Български песни за най-малките." },
+      "url": "https://www.donau-nrw.de/de/chor-fuer-kinder/"
+    },
+    {
+      "id": "mitgliedschaft",
+      "category": "verein",
+      "order": 1,
+      "active": true,
+      "featured": false,
+      "icon": "users",
+      "title": { "de": "Mitglied werden", "bg": "Станете член" },
+      "description": { "de": "Unterstützen Sie die bulgarische Gemeinschaft in Düsseldorf.", "bg": "Подкрепете българската общност в Дюселдорф." },
+      "url": "https://www.donau-nrw.de/de/mitgliedschaft/",
+      "urls": { "de": "https://www.donau-nrw.de/de/mitgliedschaft/", "bg": "https://www.donau-nrw.de/chlenstvo/" }
+    },
+    {
+      "id": "beitrittserklaerung",
+      "category": "verein",
+      "order": 2,
+      "active": true,
+      "featured": false,
+      "icon": "document",
+      "title": { "de": "Beitrittserklärung mit SEPA-Mandat (PDF)", "bg": "Заявление за членство със SEPA (PDF)" },
+      "description": { "de": "Zweisprachiges Formular DE/BG.", "bg": "Двуезичен формуляр DE/BG." },
+      "url": "https://www.donau-nrw.de/wp-content/uploads/2026/11/beitrittserklaerung_donau_de-bg_sepa_onepage.pdf"
+    },
+    {
+      "id": "beitrag-bezahlen",
+      "category": "verein",
+      "order": 3,
+      "active": true,
+      "featured": false,
+      "icon": "card",
+      "title": { "de": "Beitrag bezahlen", "bg": "Заплащане на такса" },
+      "description": { "de": "Mitgliedsbeitrag und Gebühren online bezahlen.", "bg": "Онлайн плащане на членски внос и такси." },
+      "url": "https://www.donau-nrw.de/de/zahlung-der-gebuhr/",
+      "urls": { "de": "https://www.donau-nrw.de/de/zahlung-der-gebuhr/", "bg": "https://www.donau-nrw.de/zaplasthane-na-tasa/" }
+    },
+    {
+      "id": "spenden",
+      "category": "verein",
+      "order": 4,
+      "active": true,
+      "featured": false,
+      "icon": "heart",
+      "title": { "de": "Spenden", "bg": "Дарения" },
+      "description": { "de": "Jeder Beitrag hilft unserer ehrenamtlichen Arbeit.", "bg": "Всеки принос помага на доброволческата ни дейност." },
+      "url": "https://www.donau-nrw.de/de/spenden/",
+      "urls": { "de": "https://www.donau-nrw.de/de/spenden/", "bg": "https://www.donau-nrw.de/dareniya/" }
+    },
+    {
+      "id": "ueber-uns",
+      "category": "verein",
+      "order": 5,
+      "active": true,
+      "featured": false,
+      "icon": "info",
+      "title": { "de": "Über uns & Team", "bg": "За нас и екип" },
+      "description": { "de": "Ehrenamtlich, unabhängig, unpolitisch – seit 2010.", "bg": "Доброволно, независимо, неполитическо – от 2010 г." },
+      "url": "https://www.donau-nrw.de/de/i-ueber-uns/",
+      "urls": { "de": "https://www.donau-nrw.de/de/i-ueber-uns/", "bg": "https://www.donau-nrw.de/za-nas/" }
+    },
+    {
+      "id": "dokumente",
+      "category": "verein",
+      "order": 6,
+      "active": true,
+      "featured": false,
+      "icon": "folder",
+      "title": { "de": "Dokumente & Satzung", "bg": "Документи и устав" },
+      "description": { "de": "Satzung, Formulare und Vereinsunterlagen.", "bg": "Устав, формуляри и документи на дружеството." },
+      "url": "https://www.donau-nrw.de/de/unterlagen/",
+      "urls": { "de": "https://www.donau-nrw.de/de/unterlagen/", "bg": "https://www.donau-nrw.de/dokumenti/" }
+    },
+    {
+      "id": "partner",
+      "category": "verein",
+      "order": 7,
+      "active": true,
+      "featured": false,
+      "icon": "handshake",
+      "title": { "de": "Partner", "bg": "Партньори" },
+      "description": { "de": "Mit wem wir zusammenarbeiten.", "bg": "С кого си сътрудничим." },
+      "url": "https://www.donau-nrw.de/de/partner/",
+      "urls": { "de": "https://www.donau-nrw.de/de/partner/", "bg": "https://www.donau-nrw.de/partnori/" }
+    },
+    {
+      "id": "blog",
+      "category": "verein",
+      "order": 8,
+      "active": true,
+      "featured": false,
+      "icon": "news",
+      "title": { "de": "Blog & Neuigkeiten", "bg": "Блог и новини" },
+      "description": { "de": "Berichte, Ankündigungen und Pressemitteilungen.", "bg": "Отчети, обяви и прессъобщения." },
+      "url": "https://www.donau-nrw.de/de/blog-2/",
+      "urls": { "de": "https://www.donau-nrw.de/de/blog-2/", "bg": "https://www.donau-nrw.de/blog/" }
+    },
+    {
+      "id": "website",
+      "category": "kontakt",
+      "order": 1,
+      "active": true,
+      "featured": false,
+      "icon": "globe",
+      "title": { "de": "Unsere Website", "bg": "Нашият уебсайт" },
+      "description": { "de": "www.donau-nrw.de", "bg": "www.donau-nrw.de" },
+      "url": "https://www.donau-nrw.de/de/home-bg/",
+      "urls": { "de": "https://www.donau-nrw.de/de/home-bg/", "bg": "https://www.donau-nrw.de/" }
+    },
+    {
+      "id": "kontakt",
+      "category": "kontakt",
+      "order": 2,
+      "active": true,
+      "featured": false,
+      "icon": "pin",
+      "title": { "de": "Kontakt & Anfahrt", "bg": "Контакти" },
+      "description": { "de": "Ansprechpartner und Postanschrift.", "bg": "Лица за контакт и адрес." },
+      "url": "https://www.donau-nrw.de/de/kontakte/",
+      "urls": { "de": "https://www.donau-nrw.de/de/kontakte/", "bg": "https://www.donau-nrw.de/kontakti/" }
+    },
+    {
+      "id": "email",
+      "category": "kontakt",
+      "order": 3,
+      "active": true,
+      "featured": false,
+      "icon": "mail",
+      "title": { "de": "E-Mail schreiben", "bg": "Пишете ни" },
+      "description": { "de": "info@donau-nrw.de", "bg": "info@donau-nrw.de" },
+      "url": "mailto:info@donau-nrw.de"
+    },
+    {
+      "id": "whatsapp-kontakt",
+      "category": "kontakt",
+      "order": 4,
+      "active": false,
+      "featured": false,
+      "icon": "whatsapp",
+      "title": { "de": "WhatsApp", "bg": "WhatsApp" },
+      "description": { "de": "Nummer aus dem Impressum – Freigabe durch den Vorstand nötig.", "bg": "Номер от Impressum – нужно е одобрение от УС." },
+      "url": "https://wa.me/4917621656072",
+      "note": "INAKTIV: Nummer stammt aus dem Impressum. Vor Aktivierung klären, ob es eine Vereins- oder Privatnummer ist (siehe LINK_AUDIT.md)."
+    }
+  ]
+}
