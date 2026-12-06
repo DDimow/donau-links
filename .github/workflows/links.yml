@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   linkcheck:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: URLs aus links.json extrahieren
@@ -45,7 +45,6 @@ jobs:
           args: >-
             --no-progress --max-retries 3 --timeout 30
             --accept 200..=299,403,429,999
-            --exclude-mail
             urls.txt
           output: lychee-report.md
           fail: false
