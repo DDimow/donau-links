@@ -35,7 +35,8 @@ def serve_config(page, cfg=None, status=200, body=None):
 
 
 def ready(page):
-    page.wait_for_function("document.documentElement.classList.contains('is-ready') || document.documentElement.classList.contains('is-error')")
+    # selector wait instead of wait_for_function: the page CSP forbids eval-based polling
+    page.wait_for_selector("html.is-ready, html.is-error", state="attached")
 
 
 # ---------- layout at required viewports ----------
@@ -221,7 +222,7 @@ def test_config_errors_show_friendly_message(make_page, base_url, status, body):
     page = make_page()
     serve_config(page, status=status, body=body)
     page.goto(base_url)
-    page.wait_for_function("document.documentElement.classList.contains('is-error')")
+    page.wait_for_selector("html.is-error", state="attached")
     notice = page.locator("#status .notice")
     assert "nicht geladen" in notice.inner_text()
     assert notice.locator("a").get_attribute("href").startswith("https://www.donau-nrw.de/")
@@ -359,3 +360,23 @@ def test_axe_no_violations(make_page, base_url, lang, scheme):
     violations = results.response["violations"]
     report = [(v["id"], v["impact"], [n["target"] for n in v["nodes"]][:3]) for v in violations]
     assert violations == [], report
+
+
+# ---------- layout stability (Lighthouse CLS) ----------
+
+@pytest.mark.parametrize("width,height", [(390, 844), (1440, 900)])
+def test_no_layout_shift_while_links_load(make_page, base_url, width, height):
+    page = make_page(width, height)
+    page.add_init_script("""
+      window.__cls = 0;
+      new PerformanceObserver(list => {
+        for (const e of list.getEntries()) if (!e.hadRecentInput) window.__cls += e.value;
+      }).observe({ type: 'layout-shift', buffered: true });
+    """)
+    real = open(os.path.join(ROOT, "data", "links.json"), encoding="utf-8").read()
+    page.route("**/data/links.json", lambda route: (page.wait_for_timeout(500), route.fulfill(body=real, content_type="application/json")))
+    page.goto(base_url)
+    ready(page)
+    page.wait_for_timeout(800)
+    cls = page.evaluate("window.__cls")
+    assert cls < 0.1, f"CLS {cls:.3f}"
