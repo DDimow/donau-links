@@ -1,0 +1,8 @@
+tests/artifacts/
+__pycache__/
+.pytest_cache/
+_site/
+urls.txt
+lychee-report.md
+.lighthouseci/
+.venv/

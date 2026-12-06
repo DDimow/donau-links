@@ -1,0 +1,63 @@
+name: Links prüfen (defekte Links)
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # jeden Montag 06:17 UTC
+  pull_request:
+    paths: ["data/links.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  linkcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: URLs aus links.json extrahieren
+        run: |
+          python - <<'PY'
+          import json
+          cfg = json.load(open("data/links.json", encoding="utf-8"))
+          urls = set()
+          def add(u):
+              if isinstance(u, str) and u.startswith("https://"):
+                  urls.add(u)
+          for l in cfg["links"]:
+              if l.get("active", True):
+                  add(l.get("url"))
+                  for u in (l.get("urls") or {}).values():
+                      add(u)
+          for s in cfg["site"].get("social", []):
+              add(s.get("url"))
+          for v in cfg["site"]["legal"].values():
+              for u in v.values():
+                  add(u)
+          open("urls.txt", "w").write("\n".join(sorted(urls)) + "\n")
+          print(len(urls), "URLs")
+          PY
+      - name: Links prüfen (lychee)
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 3 --timeout 30
+            --accept 200..=299,403,429,999
+            --exclude-mail
+            urls.txt
+          output: lychee-report.md
+          fail: false
+      - name: Ergebnis anzeigen
+        run: cat lychee-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Issue bei defekten Links anlegen (nur geplanter Lauf)
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name == 'schedule'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Defekte Links auf der Linkseite gefunden"
+          content-filepath: lychee-report.md
+          labels: links, wartung
+      - name: Fehlschlagen bei defekten Links (PR / manuell)
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'schedule'
+        run: exit 1
