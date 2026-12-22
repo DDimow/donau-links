@@ -79,7 +79,6 @@ def test_rendered_links_match_config(make_page, base_url):
     ready(page)
     shown = page.eval_on_selector_all("[data-id]", "els => els.map(e => e.dataset.id)")
     assert sorted(shown) == sorted(active_ids(REAL, datetime.now()))
-    assert "whatsapp-kontakt" not in shown  # inactive in config
 
 
 def test_external_links_are_safe(make_page, base_url):

@@ -35,6 +35,7 @@ Statuswerte:
 | Facebook | `site.social` | facebook.com/profile.php?id=100085522233168 | | Impressum, Footer | 200* | ✅ (Weiterleitung auf Profil „DE-BG Gesellschaft Donau NRW eV“) |
 | Instagram | `site.social` | instagram.com/ensemble.donau/ | | Impressum | 200* | ✅ |
 | YouTube | `site.social` | youtube.com/channel/UCTGZe9RSQJET7EE3YJW5Dmw | | Impressum | 200 | ✅ |
+| WhatsApp | `whatsapp-kontakt` | wa.me/4917621656072 | (gleich) | Impressum | n/a | ✅ (vom Vorstand freigegeben, 12/2026) |
 | LinkedIn | `site.social` | linkedin.com/company/de-bg-donau/ | | Impressum | 200* | ✅ |
 | Impressum | `site.legal` | /de/impressum-de/ | /impressum/ | Footer | 200 | ✅ |
 | Datenschutzerklärung | `site.legal` | /datenschutzerklarung/ | (nur Deutsch vorhanden) | Footer | 200 | ✅ |
@@ -54,7 +55,7 @@ Alle Adressen ohne Domain beginnen mit `https://www.donau-nrw.de`.
 
 | ID | Was | Frage |
 |---|---|---|
-| `whatsapp-kontakt` | wa.me/4917621656072 (Nummer aus dem Impressum) | Ist das eine Vereinsnummer oder eine private Nummer? Darf sie für WhatsApp-Kontakt beworben werden? Wenn ja: `"active": true` setzen. |
+| – | – | Derzeit keine offenen Entscheidungen. |
 
 ## 4. Nicht gefunden – bitte Links liefern
 

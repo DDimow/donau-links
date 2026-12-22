@@ -6,13 +6,13 @@
     "defaultLanguage": "de",
     "name": {
       "de": "Deutsch-Bulgarische Gesellschaft „Donau“ NRW e.V.",
-      "bg": "Германо-българско дружество „Дунав“ NRW e.V."
+      "bg": "Немско-българско дружество „Дунав“ NRW e.V."
     },
     "shortName": { "de": "Donau", "bg": "Дунав" },
     "location": { "de": "Düsseldorf · seit 2010", "bg": "Дюселдорф · от 2010" },
     "intro": {
       "de": "Bulgarische Kultur in Düsseldorf: Volkstanz, Sprachschule, Feste und Begegnungen – für alle, die Bulgarien im Herzen tragen.",
-      "bg": "Българска култура в Дюселдорф: народни танци, училище по български език, празници и срещи – за всички, които носят България в сърцето си."
+      "bg": "Българска култура в Дюселдорф: народни танци, школа по български език, празници и срещи – за всички, които носят България в сърцето си."
     },
     "logo": "assets/logo/logo-mark.png",
     "mainWebsite": { "de": "https://www.donau-nrw.de/de/home-bg/", "bg": "https://www.donau-nrw.de/" },
@@ -316,13 +316,12 @@
       "id": "whatsapp-kontakt",
       "category": "kontakt",
       "order": 4,
-      "active": false,
+      "active": true,
       "featured": false,
       "icon": "whatsapp",
       "title": { "de": "WhatsApp", "bg": "WhatsApp" },
-      "description": { "de": "Nummer aus dem Impressum – Freigabe durch den Vorstand nötig.", "bg": "Номер от Impressum – нужно е одобрение от УС." },
-      "url": "https://wa.me/4917621656072",
-      "note": "INAKTIV: Nummer stammt aus dem Impressum. Vor Aktivierung klären, ob es eine Vereins- oder Privatnummer ist (siehe LINK_AUDIT.md)."
+      "description": { "de": "Nummer aus dem Impressum", "bg": "Номер от Impressum" },
+      "url": "https://wa.me/4917621656072"
     }
   ]
 }
