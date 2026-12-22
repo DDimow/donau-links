@@ -116,7 +116,7 @@ def test_language_switch_and_persistence(make_page, base_url):
     # language-specific URL is used
     assert page.locator("[data-id='spenden']").get_attribute("href") == "https://www.donau-nrw.de/dareniya/"
     # fallback to the default URL when no BG URL exists
-    assert page.locator("[data-id='kinderchor']").get_attribute("href") == "https://www.donau-nrw.de/de/chor-fuer-kinder/"
+    assert page.locator("[data-id='anmeldung-sprachschule']").get_attribute("href") == "https://www.donau-nrw.de/wp-content/uploads/2026/12/anmeldeformular_bulgarische_schule_donau_2026.pdf"
     page.reload()
     ready(page)
     assert page.evaluate("document.documentElement.lang") == "bg", "language not remembered"

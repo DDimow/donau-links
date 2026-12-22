@@ -19,10 +19,9 @@ Statuswerte:
 | Volkstänze für Erwachsene | `volkstanz-erwachsene` | /de/bulgarische-volkstanze-fur-erwachsene/ | /bulgarski-narodni-tanci-za-vuzrastni/ | Menü „Aktivitäten“ | 200 | ✅ |
 | Tanzschule Kinder & Jugendliche | `tanzschule-kinder` | /de/bulgarische-volkstaenze-fuer-kinder-und-jugendliche/ | /bulgarski-narodni-tanci-za-deca-i-unoshi/ | Menü „Aktivitäten“ | 200 | ✅ |
 | Bulgarische Sprachschule | `sprachschule` | /de/bulgarische-shule-dusseldorf/ | /shkola-po-bulgarski-ezik-za-deca/ | Menü „Aktivitäten“ | 200 | ✅ |
-| Anmeldeformular Sprachschule (PDF) | `anmeldung-sprachschule` | /wp-content/uploads/2026/11/anmeldeformular_bulgarische_schule_donau_2026.pdf | (gleich) | Dokumente | 200 | ✅ |
-| Chor für Kinder | `kinderchor` | /de/chor-fuer-kinder/ | – (keine BG-Seite, DE wird verwendet) | Footer „Links“ | 200 | ✅ |
+| Anmeldeformular Sprachschule (PDF) | `anmeldung-sprachschule` | /wp-content/uploads/2026/12/anmeldeformular_bulgarische_schule_donau_2026.pdf | (gleich) | Dokumente | 200 | ✅ |
 | Mitglied werden | `mitgliedschaft` | /de/mitgliedschaft/ | /chlenstvo/ | Menü „Mitglied werden“ | 200 | ✅ |
-| Beitrittserklärung + SEPA (PDF) | `beitrittserklaerung` | /wp-content/uploads/2026/11/beitrittserklaerung_donau_de-bg_sepa_onepage.pdf | (gleich, zweisprachig) | Mitgliedschaft, Dokumente | 200 | ✅ |
+| Beitrittserklärung + SEPA (PDF) | `beitrittserklaerung` | /wp-content/uploads/2026/12/beitrittserklaerung_donau_de-bg_sepa_nov2026.pdf | (gleich, zweisprachig) | Mitgliedschaft, Dokumente | 200 | ✅ |
 | Beitrag bezahlen | `beitrag-bezahlen` | /de/zahlung-der-gebuhr/ | /zaplasthane-na-tasa/ | Mitgliedschaft | 200 | ✅ |
 | Spenden | `spenden` | /de/spenden/ | /dareniya/ | Kopfzeile „Spenden“ | 200 | ✅ |
 | Über uns & Team | `ueber-uns` | /de/i-ueber-uns/ | /za-nas/ | Menü „Über den Verein“ | 200 | ✅ |
@@ -36,6 +35,7 @@ Statuswerte:
 | Instagram | `site.social` | instagram.com/ensemble.donau/ | | Impressum | 200* | ✅ |
 | YouTube | `site.social` | youtube.com/channel/UCTGZe9RSQJET7EE3YJW5Dmw | | Impressum | 200 | ✅ |
 | WhatsApp | `whatsapp-kontakt` | wa.me/4917621656072 | (gleich) | Impressum | n/a | ✅ (vom Vorstand freigegeben, 12/2026) |
+| WhatsApp-Community | `site.social` | chat.whatsapp.com/LX16WfHqigxLGBrrEWfejT | | vom Vorstand geliefert, 12/2026 | n/a | ✅ (Einladungslink: jede/r kann beitreten) |
 | LinkedIn | `site.social` | linkedin.com/company/de-bg-donau/ | | Impressum | 200* | ✅ |
 | Impressum | `site.legal` | /de/impressum-de/ | /impressum/ | Footer | 200 | ✅ |
 | Datenschutzerklärung | `site.legal` | /datenschutzerklarung/ | (nur Deutsch vorhanden) | Footer | 200 | ✅ |
@@ -62,7 +62,6 @@ Alle Adressen ohne Domain beginnen mit `https://www.donau-nrw.de`.
 | Gesucht | Ergebnis der Recherche | Nächster Schritt |
 |---|---|---|
 | Bulgarian Business Club Düsseldorf | Kein Hinweis auf www.donau-nrw.de (weder DE noch BG, weder Seiten noch Beiträge noch Partnerseite) | Offizielle URL vom Vorstand erfragen |
-| WhatsApp-Community | Kein Einladungslink auf der Website | Community-Link vom Vorstand; **Achtung:** Einladungslinks öffentlich zu posten bedeutet, dass jede/r beitreten kann |
 | Newsletter | Nur als eingebettetes Anmeldeformular im Footer jeder Seite („Newsletter abonnieren“), **keine eigene Adresse** | Entweder eine eigene Newsletter-Seite auf der Website anlegen und dann verlinken, oder auf die Startseite verweisen |
 | Kulturprojekte | Keine eigene Seite. Projekte erscheinen nur als Blogbeiträge | Blog ist verlinkt. Bei Bedarf Projektseite anlegen |
 | Veranstaltungsseite (DE) | Nicht vorhanden | Facebook-Gruppe verlinkt |

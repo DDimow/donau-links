@@ -25,6 +25,7 @@
       { "id": "instagram", "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/ensemble.donau/", "active": true },
       { "id": "youtube", "label": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/channel/UCTGZe9RSQJET7EE3YJW5Dmw", "active": true },
       { "id": "linkedin", "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/company/de-bg-donau/", "active": true },
+      { "id": "whatsapp-community", "label": "WhatsApp-Community", "icon": "whatsapp", "url": "https://chat.whatsapp.com/LX16WfHqigxLGBrrEWfejT", "active": true },
       { "id": "email", "label": "E-Mail", "icon": "mail", "url": "mailto:info@donau-nrw.de", "active": true }
     ]
   },
@@ -169,18 +170,7 @@
       "icon": "document",
       "title": { "de": "Anmeldeformular Sprachschule (PDF)", "bg": "Формуляр за записване в школата (PDF)" },
       "description": { "de": "Zum Ausdrucken und Ausfüllen.", "bg": "За разпечатване и попълване." },
-      "url": "https://www.donau-nrw.de/wp-content/uploads/2026/11/anmeldeformular_bulgarische_schule_donau_2026.pdf"
-    },
-    {
-      "id": "kinderchor",
-      "category": "mitmachen",
-      "order": 5,
-      "active": true,
-      "featured": false,
-      "icon": "music",
-      "title": { "de": "Chor für Kinder", "bg": "Хор за деца" },
-      "description": { "de": "Bulgarische Lieder für die Kleinen.", "bg": "Български песни за най-малките." },
-      "url": "https://www.donau-nrw.de/de/chor-fuer-kinder/"
+      "url": "https://www.donau-nrw.de/wp-content/uploads/2026/12/anmeldeformular_bulgarische_schule_donau_2026.pdf"
     },
     {
       "id": "mitgliedschaft",
@@ -203,7 +193,7 @@
       "icon": "document",
       "title": { "de": "Beitrittserklärung mit SEPA-Mandat (PDF)", "bg": "Заявление за членство със SEPA (PDF)" },
       "description": { "de": "Zweisprachiges Formular DE/BG.", "bg": "Двуезичен формуляр DE/BG." },
-      "url": "https://www.donau-nrw.de/wp-content/uploads/2026/11/beitrittserklaerung_donau_de-bg_sepa_onepage.pdf"
+      "url": "https://www.donau-nrw.de/wp-content/uploads/2026/12/beitrittserklaerung_donau_de-bg_sepa_nov2026.pdf"
     },
     {
       "id": "beitrag-bezahlen",
