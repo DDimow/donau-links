@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.2 – 2026-12-22
+
+- New last section „Други полезни линкове“ / „Weitere nützliche Links“
+- Added link to the Consulate General of the Republic of Bulgaria in Düsseldorf
+
 ## v1.0.1 – 2026-12-22
 
 - Bulgarian association name corrected to „Немско-българско дружество „Дунав“ NRW e.V.“

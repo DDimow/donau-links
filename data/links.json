@@ -33,7 +33,8 @@
     { "id": "aktuell", "order": 1, "title": { "de": "Aktuell", "bg": "Актуално" } },
     { "id": "mitmachen", "order": 2, "title": { "de": "Mitmachen", "bg": "Включете се" } },
     { "id": "verein", "order": 3, "title": { "de": "Der Verein", "bg": "Дружеството" } },
-    { "id": "kontakt", "order": 4, "title": { "de": "Kontakt", "bg": "Контакти" } }
+    { "id": "kontakt", "order": 4, "title": { "de": "Kontakt", "bg": "Контакти" } },
+    { "id": "nuetzlich", "order": 5, "title": { "de": "Weitere nützliche Links", "bg": "Други полезни линкове" } }
   ],
   "links": [
     {
@@ -312,6 +313,17 @@
       "title": { "de": "WhatsApp", "bg": "WhatsApp" },
       "description": { "de": "Nummer aus dem Impressum", "bg": "Номер от Impressum" },
       "url": "https://wa.me/4917621656072"
+    },
+    {
+      "id": "generalkonsulat",
+      "category": "nuetzlich",
+      "order": 1,
+      "active": true,
+      "featured": false,
+      "icon": "globe",
+      "title": { "de": "Generalkonsulat der Republik Bulgarien in Düsseldorf", "bg": "Генерално консулство на Република България в Дюселдорф" },
+      "description": { "de": "Konsularische Dienste für NRW.", "bg": "Консулски услуги за NRW." },
+      "url": "https://www.mfa.bg/embassies/germanydusseldorf"
     }
   ]
 }

@@ -31,6 +31,7 @@ Statuswerte:
 | Website | `website` | /de/home-bg/ | / | – | 200 | ✅ |
 | Kontakt | `kontakt` | /de/kontakte/ | /kontakti/ | Menü „Kontakt“ | 200 | ✅ |
 | E-Mail | `email` | mailto:info@donau-nrw.de | (gleich) | Impressum, Footer | n/a | ✅ (Adresse aus Impressum) |
+| Generalkonsulat Düsseldorf | `generalkonsulat` | mfa.bg/embassies/germanydusseldorf | (gleich) | vom Vorstand gewünscht, 12/2026; offizielle Seite des bulg. Außenministeriums (Adresse wie im Website-Beitrag zum Literaturabend) | 200* | ✅ |
 | Facebook | `site.social` | facebook.com/profile.php?id=100085522233168 | | Impressum, Footer | 200* | ✅ (Weiterleitung auf Profil „DE-BG Gesellschaft Donau NRW eV“) |
 | Instagram | `site.social` | instagram.com/ensemble.donau/ | | Impressum | 200* | ✅ |
 | YouTube | `site.social` | youtube.com/channel/UCTGZe9RSQJET7EE3YJW5Dmw | | Impressum | 200 | ✅ |
